@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# PyTorch models (VERY IMPORTANT)
+*.pt
+*.pth
+
+# uploads folder
+uploads/
+
+# node_modules
+node_modules/
+
+# build files
+build/
+dist/
+
+# env
+.env

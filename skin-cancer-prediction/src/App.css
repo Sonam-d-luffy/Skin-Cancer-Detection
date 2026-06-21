@@ -1,0 +1,158 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  width: 450px;
+  background: #111827;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.6);
+  text-align: center;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* TITLE */
+.title {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* 🔥 DROP ZONE */
+.dropzone {
+  width: 100%;
+  height: 220px;
+  border: 2px dashed #6b7280;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background: #0b1220;
+  transition: 0.3s;
+  overflow: hidden;
+  position: relative;
+}
+
+/* hover */
+.dropzone:hover {
+  border-color: #3b82f6;
+  background: #111827;
+  transform: scale(1.02);
+}
+
+/* active drag */
+.dropzone.active {
+  border-color: #22c55e;
+  background: #0f172a;
+}
+
+/* preview image */
+.dropzone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* text inside dropzone */
+.drop-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #e5e7eb;
+}
+
+.drop-text span {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+.btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* RESULT */
+.result-box {
+  margin-top: 20px;
+  padding: 18px;
+  background: #1f2937;
+  border-radius: 12px;
+  border: 1px solid #374151;
+}
+
+.prediction {
+  font-size: 18px;
+  font-weight: bold;
+  color: #22c55e;
+}
+
+/* CONFIDENCE BAR */
+.bar {
+  width: 100%;
+  height: 12px;
+  background: #374151;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  transition: width 0.5s ease;
+}
+
+.confidence-text {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+/* animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
